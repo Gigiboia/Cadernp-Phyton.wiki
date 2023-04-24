@@ -26,3 +26,4 @@ Para sair do prompt do python digitar:
 `identação`
 if 5>2:
 **TAB** print("cinco é maior que 2")
+Quando aplicar utilizar o número por extenso para que não de erro.
