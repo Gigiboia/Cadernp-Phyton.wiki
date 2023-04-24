@@ -22,3 +22,7 @@ Para entrar no prompt do python digitar python:
 Para sair do prompt do python digitar:
 
 `exit()`
+***
+`identação`
+if 5>2:
+**TAB** print("cinco é maior que 2")
