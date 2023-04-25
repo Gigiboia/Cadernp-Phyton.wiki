@@ -35,6 +35,8 @@ Quando aplicar utilizar o número por extenso para que não de erro.
 **1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números**
 
 Resposta:https://github.com/Gigiboia/Cadernp-Phyton/blob/main/multiplicador.py
+***
+
 **2.2 - Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade**
 
 Resposta:https://github.com/Gigiboia/Cadernp-Phyton/blob/main/idade.py
