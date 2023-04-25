@@ -36,3 +36,4 @@ Quando aplicar utilizar o número por extenso para que não de erro.
 
 Resposta:https://github.com/Gigiboia/Cadernp-Phyton/blob/main/multiplicador.py
 
+## 2.2 - Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade
