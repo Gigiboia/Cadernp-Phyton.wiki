@@ -42,4 +42,4 @@ x2=int(num2)
 result=x1*x2
 print("O resultado da multiplicação é:",result)
 
-##RESPOSTA## https://github.com/Gigiboia/Cadernp-Phyton/wiki
+RESPOSTA  https://github.com/Gigiboia/Cadernp-Phyton/wiki
