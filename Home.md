@@ -31,8 +31,8 @@ if 5>2:
 Quando aplicar utilizar o número por extenso para que não de erro.
 
 
-2 - Exercicios de programação
-1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números Resposta:
+**2 - Exercicios de programação**
+**1 -** Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números Resposta:
 
 print("Bem vindo ao multiplicador")
 num1=(input("digite um número inteiro:"))
@@ -42,4 +42,4 @@ x2=int(num2)
 result=x1*x2
 print("O resultado da multiplicação é:",result)
 
-https://github.com/Gigiboia/Cadernp-Phyton/wiki
+##RESPOSTA## https://github.com/Gigiboia/Cadernp-Phyton/wiki
