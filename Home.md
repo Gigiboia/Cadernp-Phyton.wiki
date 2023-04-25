@@ -32,14 +32,5 @@ Quando aplicar utilizar o número por extenso para que não de erro.
 ***
 
 **2 - Exercicios de programação**
-**1 -** Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números Resposta:
+**1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números Resposta:https://github.com/Gigiboia/Cadernp-Phyton/blob/main/multiplicador.py
 
-print("Bem vindo ao multiplicador")
-num1=(input("digite um número inteiro:"))
-num2=(input("digite outro número inteiro:"))
-x1=int(num1)
-x2=int(num2)
-result=x1*x2
-print("O resultado da multiplicação é:",result)
-
-RESPOSTA  https://github.com/Gigiboia/Cadernp-Phyton/wiki
