@@ -67,7 +67,7 @@ Adicionar "Character" define o personagem e na mesma linha escrever dentro de as
 ***
 ## 4 - Menu interativo RENPY
 
-4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:
+**4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:**
 
  s "Sure, but what's a \"visual novel?\""
 
