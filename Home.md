@@ -107,5 +107,14 @@ label marry:
 5.2 - Faça um Programa que peça a temperatura em graus Fahrenheit, transforme e mostre a temperatura em graus Celsius.
 
 C = 5 * ((F-32) / 9).
+f=input ("Qual a temperatura em °F?")
+
+x=float(f)
+
+print (x)
+
+C= 5 * (x-32) /9
+
+print(C) 
 
 5.3 - Faça um programa que peça para o usuario digitar uma letra e verifique se a letra é vogal ou consoante
