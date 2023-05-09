@@ -107,14 +107,15 @@ label marry:
 5.2 - Faça um Programa que peça a temperatura em graus Fahrenheit, transforme e mostre a temperatura em graus Celsius.
 
 C = 5 * ((F-32) / 9).
-f=input ("Qual a temperatura em °F?")
 
-x=float(f)
+´f=input ("Qual a temperatura em °F?")´
 
-print (x)
+´x=float(f)´
 
-C= 5 * (x-32) /9
+´print (x)´
 
-print(C) 
+´C= 5 * (x-32) /9´
 
-5.3 - Faça um programa que peça para o usuario digitar uma letra e verifique se a letra é vogal ou consoante
+´print(C)´
+
+5.3 - Faça um programa que peça para o usuário digitar uma letra e verifique se a letra é vogal ou consoante
