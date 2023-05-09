@@ -117,6 +117,6 @@ C = 5 * ((F-32) / 9).
 
 `C= 5 * (x-32) /9`
 
-´print(C)´
+`print(C)`
 
 5.3 - Faça um programa que peça para o usuário digitar uma letra e verifique se a letra é vogal ou consoante
